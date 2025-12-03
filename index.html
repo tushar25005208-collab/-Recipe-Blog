@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🍲 Recipe Blog</h1>
+    <input type="text" id="searchBar" placeholder="Search recipes...">
+  </header>
+
+  <main>
+    <section id="recipeList"></section>
+
+    <section id="addRecipe">
+      <h2>Submit Your Recipe</h2>
+      <form id="recipeForm">
+        <input type="text" id="recipeName" placeholder="Recipe name" required>
+        <textarea id="recipeDetails" placeholder="Recipe details" required></textarea>
+        <button type="submit">Add Recipe</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
